@@ -2,4 +2,4 @@ Welcome to the go wiki!
 
 ## Agenda:
 
-- [ ] Golang Mem Manage learn
+- Golang mem Manage learn(todo)
